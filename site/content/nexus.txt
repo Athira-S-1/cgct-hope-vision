@@ -1,0 +1,15 @@
+A collaborative platform uniting the leaders, convenors, coordinators and changemakers of Learn Sphere, Path Finder, Skill Forge, HOPE, HOPE PLUS and HOPE CARES.
+# Communities
+## Our three communities
+### Learn Sphere
+State-level learning circles and academic support: weekly notes, revision, monthly tests, study groups.
+Convenors: Nikhil Anilkumar, Sruthi
+Coordinators: Sradha, Adhya
+### Path Finder
+Career paths: internships, mock interviews, industry sessions, resume preparation.
+Convenors: Divya Mohan, Ameesha
+Coordinators: Paravathy, Abhishek Jayachandran
+### Skill Forge
+New skills: discussions, monthly challenges, career transition guidance.
+Convenors: Gopika, Aswin
+Coordinators: Bhagyashree, Megha
